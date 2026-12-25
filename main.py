@@ -1,15 +1,15 @@
-"""The Flavor Drawer Smokes Again — one-line toaster excuse entry.
+"""Hostage in the Crumb Tray — one-line toaster excuse entry.
 
-The toaster's grudge is specific (a crumb tray untouched since
-Thanksgiving), the owner's nickname for it is the punchline, and the
-tray is still smoking when the line ends.
+The setup quietly plants a wedding, the back half pays it off with the
+missing ring hiding in the neglected crumb tray, and the toaster ends
+the line still holding that ring hostage — leverage, not just smoke.
 """
 
 import os
 
 TEXT = (
     "I burned it black because you haven't emptied my crumb tray since "
-    "Thanksgiving — you call it 'the flavor drawer,' and it's smoking again."
+    "your wedding — your missing wedding ring is in there, and I'm keeping it."
 )
 
 
