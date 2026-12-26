@@ -1,15 +1,16 @@
-"""Hostage in the Crumb Tray — one-line toaster excuse entry.
+"""Ransom Note in the Crumb Tray — one-line toaster excuse entry.
 
-The setup quietly plants a wedding, the back half pays it off with the
-missing ring hiding in the neglected crumb tray, and the toaster ends
-the line still holding that ring hostage — leverage, not just smoke.
+The missing wedding ring gives the toaster leverage, breakfast stays
+burnt while the ransom goes unpaid, and the itemised demands escalate
+from a deep clean and an apology to the real prize: Sundays off.
 """
 
 import os
 
 TEXT = (
-    "I burned it black because you haven't emptied my crumb tray since "
-    "your wedding — your missing wedding ring is in there, and I'm keeping it."
+    "I burned it black because your missing wedding ring is in my crumb "
+    "tray — breakfast stays burnt until you pay up: a deep clean, an "
+    "apology, Sundays off."
 )
 
 
@@ -20,6 +21,7 @@ def main() -> None:
         "entry must not be wrapped in quotation marks"
     )
     assert TEXT.startswith("I "), "entry is voiced by the toaster itself"
+    assert TEXT.endswith("Sundays off."), "ransom must land on its final demand"
     print(TEXT)
     candidates = []
     env_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
